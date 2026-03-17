@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Anton&display=swap');
+@import "tailwindcss";
+
+@font-face {
+    font-family: 'ONE-Mobile-Gothic';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/ONEMobileGothicRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'ONE-Mobile-Gothic';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/noonfonts_2105_2@1.0/ONEMobileGothicBold.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@theme {
+  --font-sans: "ONE-Mobile-Gothic", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anton", sans-serif;
+}
+
+body {
+  font-family: var(--font-sans);
+}
